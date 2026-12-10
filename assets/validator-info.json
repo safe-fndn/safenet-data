@@ -25,7 +25,7 @@
 		"commission": 0.05,
 		"is_active": true,
 		"label": "Core Contributors",
-		"participation_rate_14d": 0.7220543806646526
+		"participation_rate_14d": 0.6722972972972973
 	},
 	{
 		"address": "0xD8997c2a94052C4FB79B53b3e255c1F07c99305B",
@@ -39,6 +39,6 @@
 		"commission": 0.05,
 		"is_active": true,
 		"label": "Safe Labs",
-		"participation_rate_14d": 0.9939577039274925
+		"participation_rate_14d": 0.9932432432432432
 	}
 ]
