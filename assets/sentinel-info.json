@@ -3,7 +3,7 @@
 		"address": "0x101d59DBB8C5e70f45D52634f23800fCa4Fbe031",
 		"is_active": true,
 		"label": "OpenCover",
-		"participation_rate_14d": 0.32751091703056767
+		"participation_rate_14d": 0.314410480349345
 	},
 	{
 		"address": "0x3BF9263Cc7Bb2312F69F5481c3337553469140a5",
@@ -21,12 +21,12 @@
 		"address": "0xb28eb357BFA420C17Bae3E6BfDB50094Fb5BabF2",
 		"is_active": true,
 		"label": "IntentGuard",
-		"participation_rate_14d": 0.03056768558951965
+		"participation_rate_14d": 0.017467248908296942
 	},
 	{
 		"address": "0xc84a0928632382E75c543ACCeD101B9525027362",
 		"is_active": true,
 		"label": "BlockSec",
-		"participation_rate_14d": 0.8471615720524017
+		"participation_rate_14d": 0.8449781659388647
 	}
 ]
