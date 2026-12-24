@@ -15,7 +15,7 @@
 		"address": "0x6D081448c04d9ef7cf8EcF54207B1931ecc25312",
 		"is_active": true,
 		"label": "Candide",
-		"participation_rate_14d": 0.7720403022670025
+		"participation_rate_14d": 0.7721731820092476
 	},
 	{
 		"address": "0xb28eb357BFA420C17Bae3E6BfDB50094Fb5BabF2",
@@ -27,6 +27,6 @@
 		"address": "0xc84a0928632382E75c543ACCeD101B9525027362",
 		"is_active": true,
 		"label": "BlockSec",
-		"participation_rate_14d": 0.8484466834592779
+		"participation_rate_14d": 0.848255569567045
 	}
 ]
